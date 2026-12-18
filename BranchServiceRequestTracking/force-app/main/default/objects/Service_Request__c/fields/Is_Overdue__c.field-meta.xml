@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Is_Overdue__c</fullName>
+    <label>Is Overdue</label>
+    <type>Checkbox</type>
+    <formula>AND(NOT(ISPICKVAL(Status__c, 'Resolved')), NOT(ISPICKVAL(Status__c, 'Closed')), NOT(ISPICKVAL(Status__c, 'Rejected')), NOW() > SLA_Due_Date__c)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    
+</CustomField>

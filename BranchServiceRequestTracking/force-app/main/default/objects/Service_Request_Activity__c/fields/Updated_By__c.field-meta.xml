@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Updated_By__c</fullName>
+    <label>Updated By</label>
+    <type>Lookup</type>
+    <referenceTo>User</referenceTo>
+    <relationshipLabel>Service Request Activities</relationshipLabel>
+    <relationshipName>Service_Request_Activities</relationshipName>
+    <deleteConstraint>SetNull</deleteConstraint>
+</CustomField>
